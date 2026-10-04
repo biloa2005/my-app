@@ -14,10 +14,10 @@ export default function WhatsAppButton() {
   return (
     <div className="fixed bottom-10 left-6 z-50">
   {/* Première onde */}
-  <span className="absolute inset-0 rounded-full bg-green-500 animate-ping opacity-30 [animation-duration:2s]" />
+  <span className="absolute inset-0 rounded-full bg-green-500 animate-ping opacity-30 [animation-duration:5s]" />
 
   {/* Deuxième onde : démarre 1 seconde plus tard */}
-  <span className="absolute inset-0 rounded-full bg-green-500 animate-ping opacity-20 [animation-duration:2s] [animation-delay:1s]" />
+  <span className="absolute inset-0 rounded-full bg-green-500 animate-ping opacity-20 [animation-duration:5s] [animation-delay:1s]" />
 
   {/* Bouton */}
   <a
@@ -25,9 +25,10 @@ export default function WhatsAppButton() {
     target="_blank"
     rel="noopener noreferrer"
     aria-label="Nous contacter par WhatsApp"
-    className="relative flex h-14 w-14 items-center justify-center rounded-full bg-green-500 text-white shadow-lg transition-all duration-300 hover:scale-110 hover:bg-green-600"
-  >
-    <FaWhatsapp size={30} />
+     className="relative flex gap-1 h-13 w-40 items-center justify-center rounded-full bg-green-500 text-white shadow-lg transition-all duration-300 hover:scale-110 hover:bg-green-600"
+   
+  >  <FaWhatsapp size={36} /> 
+Ecrivez nous
   </a>
 </div>
   );
